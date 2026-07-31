@@ -1,0 +1,13 @@
+title: "Basilio Saldarriaga"
+tagline: "QA Automation & Playwright Blog"
+description: "Blog técnico sobre QA, Playwright, Selenium y Cypress"
+url: "https://basilio9210.github.io"
+author:
+  name: Basilio Saldarriaga
+  url: https://github.com/basilio9210
+  bio: "QA profesional desde 2018, apasionado por la automatización de pruebas."
+theme: jekyll-theme-chirpy
+
+# Opciones extra
+lang: es
+timezone: America/Bogota
